@@ -1,0 +1,24 @@
+{
+  "startTime": "2026-05-24T08:46:25.272Z",
+  "steps": [
+    "Connected to MongoDB Atlas",
+    "Creating collection: users",
+    "Inserting placeholder in: users",
+    "Creating collection: user_health_profiles",
+    "Inserting placeholder in: user_health_profiles",
+    "Creating collection: health_plans",
+    "Inserting placeholder in: health_plans",
+    "Creating collection: security_events",
+    "Inserting placeholder in: security_events",
+    "Collection medicines already has 1 documents",
+    "Collection diets already has 1 documents",
+    "Collection exercises already has 1 documents",
+    "Collection hospital_visits already has 1 documents",
+    "Collection caregiver_assignments already has 1 documents",
+    "Collection health_readings already has 1 documents",
+    "Collection caregiver_activity already has 1 documents",
+    "Collection symptoms already has 1 documents"
+  ],
+  "status": "Success",
+  "endTime": "2026-05-24T08:46:25.453Z"
+}

@@ -1,0 +1,28 @@
+# Node.js backend ignores
+backend-js/node_modules/
+backend-js/.env
+backend-js/*.txt
+backend-js/raw_ai_response_full.json
+backend-js/{"
+
+# Flutter application ignores (in case git is initialized at root)
+vytalix_flutter/.dart_tool/
+vytalix_flutter/build/
+vytalix_flutter/.flutter-plugins
+vytalix_flutter/.flutter-plugins-dependencies
+vytalix_flutter/ios/Flutter/Generated.xcconfig
+vytalix_flutter/ios/Flutter/flutter_export_environment.sh
+vytalix_flutter/android/key.properties
+vytalix_flutter/windows/flutter/generated_plugins.cmake
+vytalix_flutter/macos/Flutter/Generated.xcconfig
+
+# OS/Editor ignores
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
